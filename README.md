@@ -4,7 +4,7 @@ Welcome to my GitHub profile!
 
 ## About Me
 
-I am an experienced software engineering leader based in Zürich, Switzerland, with over 12 years of expertise in embedded systems development and applied research. My career has been dedicated to driving innovative R&D initiatives and leading cross-functional teams to deliver advanced technologies. I excel in optimizing workflows, enhancing product performance, and fostering collaboration.
+Accomplished software engineer with over 12 years of expertise in embedded systems development and applied research. Proven ability to lead cross-functional teams, drive R&D initiatives, and manage complex projects. Adept at optimizing workflows, enhancing product performance, and fostering collaboration to achieve strategic objectives and impactful results.
 
 <!--
 **obriante/obriante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
