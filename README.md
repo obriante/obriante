@@ -1,22 +1,7 @@
-## Hi there 👋
+# Orazio Briante, PhD
 
-Welcome to my GitHub profile!
+Software Engineering Manager based in Cork, Ireland. I lead teams building mission-critical communications software.
 
-## About Me
+My background spans embedded Linux, Android (AOSP) and distributed systems. I’m particularly interested in using AI to diagnose build failures and automate testing.
 
-Accomplished software engineer with over 12 years of expertise in embedded systems development and applied research. Proven ability to lead cross-functional teams, drive R&D initiatives, and manage complex projects. Adept at optimizing workflows, enhancing product performance, and fostering collaboration to achieve strategic objectives and impactful results.
-
-<!--
-**obriante/obriante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages** · C, C++, Java, Python
